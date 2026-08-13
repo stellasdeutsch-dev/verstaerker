@@ -1,5 +1,5 @@
 <meta charset="utf-8">
-<title>33 наречия-усилителя немецкого — путь через пять глав · Stellas Deutsch</title>
+<title>33 наречия-усилителя немецкого — путь через шесть глав · Stellas Deutsch</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#080604">
 <meta name="description" content="Etwas, sehr, ganz и ещё 30 наречий-усилителей немецкого. Степени сравнения, четыре исключения, 33 флеш-карточки и испытание. Stellas Deutsch, A0–C1.">
@@ -28,6 +28,8 @@
   <span class="pool" aria-hidden="true"></span>
   <span class="chain c-l" aria-hidden="true"></span>
   <span class="chain c-r" aria-hidden="true"></span>
+  <span class="rays" aria-hidden="true"></span>
+  <span class="colonnade" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
 
   <div class="wrap hero-in">
     <p class="eyebrow">интерактивный урок &nbsp;·&nbsp; уровень A2 — B1</p>
@@ -53,7 +55,7 @@
 
     <div class="hero-stats">
       <span class="hs"><b class="cnt" data-n="33">0</b><em>наречия</em></span>
-      <span class="hs"><b class="cnt" data-n="5">0</b><em>глав</em></span>
+      <span class="hs"><b class="cnt" data-n="6">0</b><em>глав</em></span>
       <span class="hs"><b class="cnt" data-n="12">0</b><em>минут</em></span>
     </div>
   </div>
@@ -144,6 +146,16 @@
     </div>
   </div>
 </section>
+
+<div class="divider" aria-hidden="true">
+  <svg viewBox="0 0 400 24" preserveAspectRatio="xMidYMid meet">
+    <path d="M8 12 H150" stroke="url(#dvg)" stroke-width="1" fill="none"/>
+    <path d="M250 12 H392" stroke="url(#dvg2)" stroke-width="1" fill="none"/>
+    <path d="M200 2 L208 12 L200 22 L192 12 Z" fill="#DFBB77" opacity=".8"/>
+    <path d="M176 12 L188 12 M212 12 L224 12" stroke="#9A6825" stroke-width="1"/>
+    <circle cx="166" cy="12" r="2.4" fill="#9A6825"/><circle cx="234" cy="12" r="2.4" fill="#9A6825"/>
+  </svg>
+</div>
 
 <!-- ══════════ ГЛАВА III ══════════ -->
 <section class="ch" id="glava-3" data-chapter="Глава III · Четыре исключения" data-xp="1300">
@@ -241,14 +253,83 @@
   </div>
 </section>
 
-<!-- ══════════ ГЛАВА V — КАРТОЧКИ ══════════ -->
-<section class="ch" id="karty" data-chapter="Глава V · 33 усилителя" data-xp="2600">
-  <span class="bigword" aria-hidden="true">33</span>
+<!-- ══════════ ГЛАВА V — ШКАЛА СИЛЫ ══════════ -->
+<section class="ch" id="shkala" data-chapter="Глава V · Шкала силы" data-xp="2200">
+  <span class="bigword" aria-hidden="true">INTENSITÄT</span>
   <div class="wrap">
     <div class="chead">
       <span class="rn">V</span>
       <div>
         <p class="clabel">Глава пятая</p>
+        <h2 class="ctitle shimmer">Шкала силы</h2>
+      </div>
+    </div>
+
+    <div class="scroll-panel">
+      <p>Усилители — это не синонимы. Это <b>градусник</b>. Одно и то же предложение с разными словами звучит от «совсем нет» до «безумно».</p>
+      <p class="hint-line">Тяните ползунок или нажимайте на деления — фраза и пламя меняются</p>
+    </div>
+
+    <div class="scale">
+      <div class="scale-flame" aria-hidden="true">
+        <svg viewBox="0 0 80 120" id="flameSvg">
+          <defs>
+            <radialGradient id="fg" cx="50%" cy="76%" r="62%">
+              <stop offset="0%" stop-color="#FFFCEE"/>
+              <stop offset="34%" stop-color="#FFD98A"/>
+              <stop offset="68%" stop-color="#F0902A"/>
+              <stop offset="100%" stop-color="#8A2C00" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="fg2" cx="50%" cy="80%" r="52%">
+              <stop offset="0%" stop-color="#FFFFFF"/>
+              <stop offset="60%" stop-color="#FFE9B8" stop-opacity=".8"/>
+              <stop offset="100%" stop-color="#FFD08A" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <g id="flameG" transform="translate(40,112)">
+            <path id="flameOuter" fill="url(#fg)" d="M0,0 C-24,-20 -18,-52 0,-78 C18,-52 24,-20 0,0 Z"/>
+            <path id="flameInner" fill="url(#fg2)" d="M0,0 C-11,-12 -8,-30 0,-44 C8,-30 11,-12 0,0 Z"/>
+          </g>
+          <ellipse cx="40" cy="114" rx="26" ry="5" fill="#F0902A" opacity=".35"/>
+        </svg>
+      </div>
+
+      <div class="scale-read">
+        <p class="scale-de" id="scDe">Der Film war <b>gar nicht</b> gut.</p>
+        <p class="scale-ru" id="scRu">Фильм был совсем не хорош.</p>
+        <p class="scale-word"><span id="scWord">gar nicht</span><em id="scTr">совсем не</em></p>
+        <button class="hear" type="button" id="scHear" aria-label="Прослушать фразу"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Hören</button>
+      </div>
+
+      <input class="slider" id="scSlider" type="range" min="0" max="8" value="0" step="1" aria-label="Сила усилителя">
+      <div class="scale-notches" id="scNotch"></div>
+      <p class="scale-hint" id="scHint">Отрицание в самом низу шкалы — это тоже усилитель, просто с обратным знаком.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true">
+  <svg viewBox="0 0 400 24" preserveAspectRatio="xMidYMid meet">
+    <path d="M8 12 H150" stroke="url(#dvg)" stroke-width="1" fill="none"/>
+    <path d="M250 12 H392" stroke="url(#dvg2)" stroke-width="1" fill="none"/>
+    <path d="M200 2 L208 12 L200 22 L192 12 Z" fill="#DFBB77" opacity=".8"/>
+    <path d="M176 12 L188 12 M212 12 L224 12" stroke="#9A6825" stroke-width="1"/>
+    <circle cx="166" cy="12" r="2.4" fill="#9A6825"/><circle cx="234" cy="12" r="2.4" fill="#9A6825"/>
+    <defs>
+      <linearGradient id="dvg" x1="0" x2="1"><stop offset="0" stop-color="#9A6825" stop-opacity="0"/><stop offset="1" stop-color="#9A6825"/></linearGradient>
+      <linearGradient id="dvg2" x1="0" x2="1"><stop offset="0" stop-color="#9A6825"/><stop offset="1" stop-color="#9A6825" stop-opacity="0"/></linearGradient>
+    </defs>
+  </svg>
+</div>
+
+<!-- ══════════ ГЛАВА VI — КАРТОЧКИ ══════════ -->
+<section class="ch" id="karty" data-chapter="Глава VI · 33 усилителя" data-xp="2600">
+  <span class="bigword" aria-hidden="true">33</span>
+  <div class="wrap">
+    <div class="chead">
+      <span class="rn">VI</span>
+      <div>
+        <p class="clabel">Глава шестая</p>
         <h2 class="ctitle shimmer">Тридцать три усилителя</h2>
       </div>
     </div>
@@ -263,6 +344,13 @@
       <span class="collect-n">Собрано <b id="colN">0</b> из 33</span>
       <button class="mini" type="button" id="flipAll">Открыть все</button>
     </div>
+
+    <div class="seek">
+      <svg class="seek-i" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M13 13 L18 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <input id="seek" type="search" placeholder="Найти слово или перевод — sehr, очень, совсем…" aria-label="Поиск по карточкам" autocomplete="off">
+      <button class="seek-x" type="button" id="seekX" aria-label="Очистить">×</button>
+    </div>
+    <p class="seek-none" id="seekNone" hidden>Ничего не нашлось. Попробуйте часть слова.</p>
 
     <p class="grouph"><span class="gn">I</span>Самые нужные в разговоре<em>5 слов</em></p>
     <div class="cards" id="g1"></div>
@@ -286,6 +374,16 @@
   </div>
 </section>
 
+<div class="divider" aria-hidden="true">
+  <svg viewBox="0 0 400 24" preserveAspectRatio="xMidYMid meet">
+    <path d="M8 12 H150" stroke="url(#dvg)" stroke-width="1" fill="none"/>
+    <path d="M250 12 H392" stroke="url(#dvg2)" stroke-width="1" fill="none"/>
+    <path d="M200 2 L208 12 L200 22 L192 12 Z" fill="#DFBB77" opacity=".8"/>
+    <path d="M176 12 L188 12 M212 12 L224 12" stroke="#9A6825" stroke-width="1"/>
+    <circle cx="166" cy="12" r="2.4" fill="#9A6825"/><circle cx="234" cy="12" r="2.4" fill="#9A6825"/>
+  </svg>
+</div>
+
 <!-- ══════════ ИСПЫТАНИЕ ══════════ -->
 <section class="ch alt" id="test" data-chapter="Испытание" data-xp="3300">
   <span class="bigword" aria-hidden="true">PRÜFUNG</span>
@@ -297,13 +395,57 @@
         <h2 class="ctitle shimmer">Испытание</h2>
       </div>
     </div>
-    <div class="scroll-panel"><p>Восемь вопросов. За каждый верный — 50 XP. Никто не смотрит, можно тыкать наугад.</p></div>
+
+    <div class="medal-wrap">
+      <svg class="medal" id="medal" viewBox="0 0 300 300" aria-hidden="true">
+        <g id="medalRing"></g>
+        <circle cx="150" cy="150" r="94" fill="none" stroke="#2E2118" stroke-width="1"/>
+        <circle class="medal-arc" id="medalArc" cx="150" cy="150" r="94" fill="none"
+                stroke="url(#mg)" stroke-width="3" stroke-linecap="round"
+                transform="rotate(-90 150 150)"/>
+        <text x="150" y="143" id="medalN" text-anchor="middle" class="medal-n">0</text>
+        <text x="150" y="176" text-anchor="middle" class="medal-l">из 8</text>
+        <defs>
+          <linearGradient id="mg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#9A6825"/><stop offset=".5" stop-color="#F8E6B6"/><stop offset="1" stop-color="#F0902A"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+
+    <div class="scroll-panel"><p>Восемь вопросов. За каждый верный — 50 XP и один камень в мозаику. Никто не смотрит, можно тыкать наугад.</p></div>
 
     <div class="quiz" id="q">
       <div class="qhead"><span id="qcount">1 / 8</span><span id="qxp">+0 XP</span></div>
       <div class="qbar"><i id="qbar"></i></div>
       <div id="qbody"></div>
     </div>
+  </div>
+</section>
+
+<!-- ══════════ ПАРЫ ══════════ -->
+<section class="ch" id="pary" data-chapter="Тренировка пар" data-xp="3300">
+  <span class="bigword" aria-hidden="true">PAARE</span>
+  <div class="wrap">
+    <div class="chead">
+      <span class="rn">✧</span>
+      <div>
+        <p class="clabel">Ещё один заход</p>
+        <h2 class="ctitle shimmer">Собрать пары</h2>
+      </div>
+    </div>
+    <div class="scroll-panel">
+      <p>Шесть немецких слов и шесть переводов, перемешанных. Нажмите слово, потом его перевод.</p>
+      <p class="hint-line">Слова каждый раз новые — можно гонять сколько угодно</p>
+    </div>
+
+    <div class="pairs-head">
+      <span class="pairs-n">Найдено <b id="pairN">0</b> / 6</span>
+      <span class="pairs-miss">Промахов: <b id="pairMiss">0</b></span>
+      <button class="mini" type="button" id="pairNew">Новый раунд</button>
+    </div>
+    <div class="pairs" id="pairs"></div>
+    <p class="pairs-done" id="pairDone" hidden></p>
   </div>
 </section>
 
@@ -807,6 +949,157 @@ s.ru{text-decoration:none}
   100%{opacity:0;transform:translate(-50%,-74%) scale(1.02)}
 }
 
+
+/* ═══════════ АТМОСФЕРА: лучи, колоннада ═══════════ */
+.rays{position:absolute;inset:-20% -30%;z-index:1;pointer-events:none;opacity:.5;
+  background:repeating-conic-gradient(from 0deg at 50% 8%,
+    rgba(240,138,40,.085) 0deg 5deg, transparent 5deg 17deg);
+  mask-image:radial-gradient(ellipse at 50% 6%,#000 8%,transparent 62%);
+  -webkit-mask-image:radial-gradient(ellipse at 50% 6%,#000 8%,transparent 62%);
+  animation:turn 62s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+.colonnade{position:absolute;inset:0;z-index:1;pointer-events:none;display:flex;justify-content:space-between;overflow:hidden}
+.colonnade i{display:block;width:9vw;max-width:120px;height:100%;
+  background:linear-gradient(90deg,rgba(0,0,0,.72),rgba(30,20,12,.34) 42%,rgba(0,0,0,.72));
+  border-left:1px solid rgba(154,104,37,.09);border-right:1px solid rgba(0,0,0,.5);
+  filter:blur(1px)}
+.colonnade i:nth-child(2){transform:translateX(-42%) scaleY(.92);opacity:.6}
+.colonnade i:nth-child(3){transform:translateX(42%) scaleY(.92);opacity:.6}
+@media (max-width:759px){.colonnade i:nth-child(2),.colonnade i:nth-child(3){display:none}}
+
+/* ═══════════ РАЗДЕЛИТЕЛЬ ═══════════ */
+.divider{position:relative;z-index:3;padding:6px 0;background:var(--void)}
+.divider svg{display:block;width:min(400px,72%);height:24px;margin:0 auto;overflow:visible}
+
+/* ═══════════ ШКАЛА СИЛЫ ═══════════ */
+.scale{position:relative;border:1px solid var(--line);border-radius:6px;padding:22px 18px 26px;
+  background:linear-gradient(180deg,rgba(240,138,40,.07),transparent 62%),var(--crypt-2);
+  display:grid;gap:18px}
+.scale-flame{display:grid;place-items:center}
+.scale-flame svg{width:104px;height:150px;overflow:visible}
+#flameG{transition:transform .55s cubic-bezier(.2,.8,.3,1)}
+#flameOuter,#flameInner{animation:flick 1.5s ease-in-out infinite;transform-origin:50% 100%}
+#flameInner{animation-duration:.9s;animation-direction:reverse}
+.scale-read{text-align:center;display:grid;gap:7px}
+.scale-de{font-family:var(--serif);font-size:clamp(21px,6vw,31px);color:var(--parchment);margin:0;line-height:1.3}
+.scale-de b{color:var(--gold-hi);font-weight:400;transition:color .3s}
+.scale-ru{margin:0;color:var(--dust);font-size:15.5px}
+.scale-word{margin:6px 0 0;display:flex;flex-direction:column;gap:2px;align-items:center}
+.scale-word span{font-family:var(--serif);font-size:26px;color:var(--ember-hot)}
+.scale-word em{font-style:normal;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--dust)}
+.slider{appearance:none;-webkit-appearance:none;width:100%;height:34px;background:transparent;cursor:pointer;margin:0}
+.slider::-webkit-slider-runnable-track{height:4px;border-radius:99px;
+  background:linear-gradient(90deg,#2A3A46,#7A5A28 40%,#F0902A 74%,#FFE7B4)}
+.slider::-moz-range-track{height:4px;border-radius:99px;
+  background:linear-gradient(90deg,#2A3A46,#7A5A28 40%,#F0902A 74%,#FFE7B4)}
+.slider::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:26px;height:26px;border-radius:50%;
+  margin-top:-11px;background:radial-gradient(circle at 34% 30%,#FFF6DE,#DFBB77 46%,#8A5A18);
+  border:1px solid #FFEFC8;box-shadow:0 0 18px rgba(240,138,40,.75)}
+.slider::-moz-range-thumb{width:26px;height:26px;border-radius:50%;border:1px solid #FFEFC8;
+  background:radial-gradient(circle at 34% 30%,#FFF6DE,#DFBB77 46%,#8A5A18);box-shadow:0 0 18px rgba(240,138,40,.75)}
+.slider:focus-visible::-webkit-slider-thumb{outline:2px solid var(--gold);outline-offset:2px}
+.scale-notches{display:flex;justify-content:space-between;gap:2px;margin-top:-6px}
+.nt{flex:1;appearance:none;background:transparent;border:0;cursor:pointer;padding:6px 0 0;
+  font-family:var(--serif);font-size:10.5px;color:#6B5C4C;line-height:1.2;
+  transition:color .25s;min-height:44px;-webkit-tap-highlight-color:transparent;
+  overflow:hidden;text-overflow:ellipsis}
+.nt:hover{color:var(--gold)}
+.nt.on{color:var(--ember-hot)}
+.scale-hint{margin:0;text-align:center;font-size:13px;color:#7A6B5A;min-height:2.6em;transition:opacity .3s}
+.hear{display:inline-flex;align-items:center;gap:9px;margin:4px auto 0;cursor:pointer;
+  appearance:none;font-family:var(--sans);background:rgba(143,198,230,.1);
+  border:1px solid rgba(143,198,230,.34);color:var(--steel);border-radius:99px;
+  padding:10px 18px;min-height:44px;font-size:11.5px;font-weight:800;letter-spacing:.18em;
+  text-transform:uppercase;transition:.2s;-webkit-tap-highlight-color:transparent}
+.hear:hover{background:rgba(143,198,230,.2);border-color:var(--steel)}
+.hear[disabled]{opacity:.4;cursor:default}
+.wave{display:flex;align-items:center;gap:2px;height:13px}
+.wave i{display:block;width:2px;height:4px;border-radius:2px;background:currentColor;opacity:.85}
+.hear.play .wave i{animation:wv .62s ease-in-out infinite}
+.hear.play .wave i:nth-child(2){animation-delay:.11s}
+.hear.play .wave i:nth-child(3){animation-delay:.22s}
+.hear.play .wave i:nth-child(4){animation-delay:.33s}
+@keyframes wv{0%,100%{height:4px}50%{height:13px}}
+
+/* ═══════════ ПОИСК ПО КАРТОЧКАМ ═══════════ */
+.seek{position:relative;display:flex;align-items:center;gap:10px;margin:0 0 22px;
+  border:1px solid var(--line);border-radius:99px;padding:0 14px;background:var(--crypt-2);
+  transition:border-color .25s}
+.seek:focus-within{border-color:var(--gold-deep)}
+.seek-i{width:19px;height:19px;flex:none;color:var(--dust)}
+.seek input{flex:1;min-width:0;appearance:none;background:transparent;border:0;outline:none;
+  color:var(--parchment);font-family:var(--sans);font-size:15px;padding:14px 0;min-height:48px}
+.seek input::placeholder{color:#6B5C4C}
+.seek input::-webkit-search-cancel-button{display:none}
+.seek-x{appearance:none;background:transparent;border:0;cursor:pointer;color:var(--dust);
+  font-size:22px;line-height:1;padding:0 4px;min-height:44px;min-width:32px;opacity:0;pointer-events:none;transition:.2s}
+.seek-x.on{opacity:1;pointer-events:auto}
+.seek-x:hover{color:var(--gold-hi)}
+.seek-none{text-align:center;color:var(--dust);font-size:14.5px;margin:0 0 20px}
+.card.hide{display:none}
+.grouph.hide{display:none}
+.card.deal{animation:deal .5s cubic-bezier(.2,.8,.3,1) backwards}
+@keyframes deal{from{opacity:0;transform:translateY(22px) rotateX(-14deg);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+.chear{position:absolute;right:9px;bottom:8px;appearance:none;background:rgba(143,198,230,.14);
+  border:1px solid rgba(143,198,230,.3);color:var(--steel);border-radius:99px;
+  width:34px;height:34px;display:grid;place-items:center;cursor:pointer;padding:0;
+  transition:.2s;-webkit-tap-highlight-color:transparent}
+.chear:hover{background:rgba(143,198,230,.28)}
+.chear svg{width:15px;height:15px}
+.cb{padding-bottom:46px}
+
+/* ═══════════ МЕДАЛЬОН ═══════════ */
+.medal-wrap{display:grid;place-items:center;margin:0 0 26px}
+.medal{width:min(220px,60vw);height:auto;overflow:visible}
+.medal-tile{transition:opacity .5s ease,fill .5s ease}
+#medalRing{animation:turn 90s linear infinite;transform-origin:150px 150px}
+.medal-arc{stroke-dasharray:591;stroke-dashoffset:591;transition:stroke-dashoffset .7s cubic-bezier(.2,.8,.3,1);
+  filter:drop-shadow(0 0 7px rgba(240,138,40,.65))}
+.medal-n{font-family:var(--serif);font-size:56px;fill:#F8E6B6}
+.medal-l{font-family:var(--sans);font-size:12px;letter-spacing:.24em;fill:#9C8B75;text-transform:uppercase}
+
+/* ═══════════ ПАРЫ ═══════════ */
+.pairs-head{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:16px;
+  font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dust);font-weight:700}
+.pairs-head b{color:var(--gold-hi);font-variant-numeric:tabular-nums}
+.pairs-head .mini{margin-left:auto}
+.pairs{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.pc{appearance:none;cursor:pointer;font-family:var(--sans);min-height:64px;
+  background:var(--crypt-2);border:1px solid var(--line);border-radius:4px;
+  padding:12px 11px;color:var(--parchment);font-size:15px;line-height:1.25;
+  transition:border-color .22s,background .22s,transform .22s,opacity .4s;
+  -webkit-tap-highlight-color:transparent;display:grid;place-items:center;text-align:center}
+.pc.de-side{font-family:var(--serif);font-size:17px;color:var(--gold-hi)}
+.pc:hover:not(:disabled){border-color:var(--gold-deep);transform:translateY(-2px)}
+.pc.sel{border-color:var(--gold);background:rgba(240,138,40,.14);box-shadow:0 0 22px -8px rgba(240,138,40,.7)}
+.pc.hit{border-color:var(--ok);background:rgba(127,214,168,.12);animation:pop .4s ease}
+.pc.miss{border-color:var(--bad);animation:shake .38s ease}
+.pc:disabled{opacity:.28;cursor:default;transform:none}
+@keyframes pop{0%{transform:scale(1)}45%{transform:scale(1.06)}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:translateX(0)}22%{transform:translateX(-6px)}55%{transform:translateX(5px)}80%{transform:translateX(-3px)}}
+.pairs-done{margin:18px 0 0;text-align:center;font-size:17px;color:var(--gold-hi);animation:forgeIn .45s ease}
+
+@media (max-width:759px){
+  .nt{font-size:0;line-height:0;padding-top:4px}
+  .nt::before{content:"";display:block;width:2px;height:11px;border-radius:2px;
+    background:currentColor;margin:0 auto;opacity:.55;transition:height .25s,opacity .25s}
+  .nt.on::before{height:18px;opacity:1;box-shadow:0 0 9px var(--ember)}
+}
+@media (min-width:760px){
+  .scale{padding:30px 28px 32px;max-width:760px}
+  .scale-flame svg{width:124px;height:180px}
+  .nt{font-size:12px}
+  .pairs{grid-template-columns:repeat(3,1fr);gap:11px}
+  .seek{max-width:560px}
+  .medal{width:250px}
+}
+@media (max-width:380px){
+  .pairs{gap:7px}
+  .pc{min-height:58px;font-size:13.5px;padding:9px 7px}
+  .pc.de-side{font-size:15px}
+  .scale-word span{font-size:22px}
+}
+
 /* ── появление ── */
 .js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
 .js .rv.in{opacity:1;transform:none}
@@ -1107,10 +1400,17 @@ Object.keys(GROUPS).forEach(function(gid){
   GROUPS[gid].forEach(function(w){
     var b=document.createElement("button");
     b.type="button"; b.className="card";
+    b.dataset.find=(w[0]+" "+w[1]+" "+w[2]+" "+w[3]).toLowerCase();
     b.innerHTML='<span class="ci">'+
       '<span class="cf"><span class="cw">'+w[0]+'</span><span class="ct">'+w[1]+'</span><span class="cflip">открыть</span></span>'+
-      '<span class="cb"><span class="cde">'+w[2]+'</span><span class="cru">'+w[3]+'</span></span></span>';
-    b.addEventListener("click",function(){
+      '<span class="cb"><span class="cde">'+w[2]+'</span><span class="cru">'+w[3]+'</span>'+
+        '<span class="chear" role="button" tabindex="0" aria-label="Прослушать по-немецки">'+
+        '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 8v4h3l4 3V5L7 8H4z" fill="currentColor"/>'+
+        '<path d="M13.5 7.5a3.4 3.4 0 010 5M15.8 5.4a6.6 6.6 0 010 9.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>'+
+        '</span></span></span>';
+    b.addEventListener("click",function(ev){
+      var sp=ev.target.closest(".chear");
+      if(sp){ if(SPEAK) SPEAK(w[2],null); return; }
       var was=b.classList.contains("on");
       b.classList.toggle("on");
       if(!was && !b.dataset.counted){ b.dataset.counted="1"; flipped++; countFlip(); }
@@ -1207,7 +1507,7 @@ function answer(idx,ev){
     else if(i===idx){ b.classList.add("wrong"); b.insertAdjacentHTML("beforeend",'<span class="qmark">мимо</span>'); }
   });
   if(idx===Q.a){
-    qs++; bonusXp+=50; qXp.textContent="+"+(qs*50)+" XP"; paintHud();
+    qs++; bonusXp+=50; qXp.textContent="+"+(qs*50)+" XP"; paintHud(); MEDAL(qs,QS.length);
     var r=qBox.getBoundingClientRect(), t=ev.currentTarget.getBoundingClientRect();
     sparks(t.left-r.left+t.width/2, t.top-r.top+t.height/2);
   }
@@ -1221,6 +1521,7 @@ function answer(idx,ev){
 function done(){
   qCount.textContent="испытание пройдено";
   qBar.style.width="100%";
+  MEDAL(qs,QS.length);
   var msg = qs>=7 ? "Тема закрыта. Усилители у вас в активе, а не в списке «когда-нибудь выучу»."
           : qs>=4 ? "Половина взята. Вернитесь к карточкам главы V и пройдите испытание ещё раз — второй заход всегда лучше."
           : "Пока мало. Это нормально для первого прохода: откройте карточки, пролистайте примеры и возвращайтесь.";
@@ -1228,11 +1529,200 @@ function done(){
   var box=qBody.querySelector(".qdone");
   var again=document.createElement("button");
   again.type="button"; again.className="mini"; again.textContent="Пройти заново";
-  again.addEventListener("click",function(){ qi=0; qs=0; qXp.textContent="+0 XP"; render(); });
+  again.addEventListener("click",function(){ qi=0; qs=0; qXp.textContent="+0 XP"; MEDAL(0,QS.length); render(); });
   box.appendChild(again);
   if(qs>=6){ var r=qBox.getBoundingClientRect(); sparks(r.width/2,70); }
 }
 render();
+
+/* ═══════════ ОЗВУЧКА (Web Speech API, без внешних файлов) ═══════════ */
+var SPEAK=(function(){
+  var synth=window.speechSynthesis;
+  if(!synth) return null;
+  var voice=null;
+  function pick(){
+    var vs=synth.getVoices()||[];
+    voice = vs.filter(function(v){ return /^de/i.test(v.lang); })
+              .sort(function(a,b){ return (b.localService?1:0)-(a.localService?1:0); })[0] || null;
+  }
+  pick();
+  if(synth.onvoiceschanged!==undefined) synth.addEventListener("voiceschanged",pick);
+  return function(text,btn){
+    try{
+      synth.cancel();
+      var u=new SpeechSynthesisUtterance(text);
+      u.lang="de-DE"; u.rate=.88; u.pitch=1;
+      if(voice) u.voice=voice;
+      if(btn){
+        btn.classList.add("play");
+        u.onend=u.onerror=function(){ btn.classList.remove("play"); };
+      }
+      synth.speak(u);
+    }catch(e){ if(btn) btn.classList.remove("play"); }
+  };
+})();
+if(!SPEAK){
+  document.querySelectorAll(".hear").forEach(function(b){ b.disabled=true; b.title="Браузер не умеет синтез речи"; });
+}
+
+/* ═══════════ ШКАЛА СИЛЫ ═══════════ */
+(function(){
+  var STOPS=[
+    {w:"gar nicht",     t:"совсем не",           ru:"Фильм был совсем не хорош.",        h:"Отрицание — это тоже точка на шкале, просто с обратным знаком."},
+    {w:"nicht besonders",t:"не особенно",        ru:"Фильм был не особенно хорош.",      h:"Вежливый способ сказать «так себе». Немцы им пользуются постоянно."},
+    {w:"halbwegs",      t:"более-менее",         ru:"Фильм был более-менее ничего.",     h:"Буквально «на полпути». Ровно посередине между «плохо» и «нормально»."},
+    {w:"einigermaßen",  t:"более или менее",     ru:"Фильм был более или менее хорош.",  h:"Чуть выше halbwegs и заметно суше в звучании."},
+    {w:"ganz",          t:"вполне",              ru:"Фильм был вполне неплох.",          h:"Ловушка: ganz gut — это НЕ «совсем хорошо», а «неплохо». Слабее, чем sehr gut."},
+    {w:"recht",         t:"довольно",            ru:"Фильм был довольно хорош.",         h:"recht и ziemlich стоят почти на одной отметке. recht звучит чуть книжнее."},
+    {w:"ziemlich",      t:"довольно",            ru:"Фильм был довольно хорош.",         h:"Самый ходовой усилитель средней силы в разговоре."},
+    {w:"sehr",          t:"очень",               ru:"Фильм был очень хорош.",            h:"Нейтральная вершина. Подходит и в письме, и в речи."},
+    {w:"äußerst",       t:"крайне",              ru:"Фильм был крайне хорош.",           h:"Верх шкалы. В разговоре на этом же уровне живут wahnsinnig и echt."}
+  ];
+  var de=document.getElementById("scDe"), ru=document.getElementById("scRu"),
+      wd=document.getElementById("scWord"), tr=document.getElementById("scTr"),
+      hint=document.getElementById("scHint"), sl=document.getElementById("scSlider"),
+      nb=document.getElementById("scNotch"), hear=document.getElementById("scHear"),
+      fg=document.getElementById("flameG");
+  var cur=0;
+  function sentence(i){ return "Der Film war "+STOPS[i].w+" gut."; }
+  function paint(i,quiet){
+    cur=i; var o=STOPS[i];
+    de.innerHTML='Der Film war <b>'+o.w+'</b> gut.';
+    ru.textContent=o.ru; wd.textContent=o.w; tr.textContent=o.t;
+    hint.style.opacity=0;
+    setTimeout(function(){ hint.textContent=o.h; hint.style.opacity=1; },140);
+    var k=.34+(i/(STOPS.length-1))*1.05;
+    fg.setAttribute("transform","translate(40,112) scale("+k.toFixed(3)+")");
+    nb.querySelectorAll(".nt").forEach(function(b,j){ b.classList.toggle("on",j===i); });
+    if(sl.value!=i) sl.value=i;
+    if(!quiet && SPEAK && nb.dataset.touched==="1") SPEAK(sentence(i));
+  }
+  STOPS.forEach(function(o,i){
+    var b=document.createElement("button");
+    b.type="button"; b.className="nt"; b.textContent=o.w;
+    b.addEventListener("click",function(){ nb.dataset.touched="1"; paint(i); });
+    nb.appendChild(b);
+  });
+  sl.addEventListener("input",function(){ paint(+sl.value,true); });
+  sl.addEventListener("change",function(){ nb.dataset.touched="1"; });
+  if(hear && SPEAK) hear.addEventListener("click",function(){ SPEAK(sentence(cur),hear); });
+  paint(0,true);
+})();
+
+/* ═══════════ ПОИСК ПО КАРТОЧКАМ ═══════════ */
+(function(){
+  var inp=document.getElementById("seek"), x=document.getElementById("seekX"),
+      none=document.getElementById("seekNone");
+  function apply(){
+    var q=inp.value.trim().toLowerCase();
+    x.classList.toggle("on", q.length>0);
+    var shown=0;
+    document.querySelectorAll(".card").forEach(function(c){
+      var hit = !q || c.dataset.find.indexOf(q)>=0;
+      c.classList.toggle("hide",!hit);
+      if(hit) shown++;
+    });
+    // заголовок группы прячем, если в ней ничего не осталось
+    document.querySelectorAll(".grouph").forEach(function(h){
+      var box=h.nextElementSibling;
+      var any=box && box.querySelector(".card:not(.hide)");
+      h.classList.toggle("hide",!any);
+      if(box) box.style.display = any ? "" : "none";
+    });
+    none.hidden = shown>0;
+  }
+  inp.addEventListener("input",apply);
+  x.addEventListener("click",function(){ inp.value=""; apply(); inp.focus(); });
+})();
+
+/* ═══════════ МЕДАЛЬОН ИСПЫТАНИЯ ═══════════ */
+var MEDAL=(function(){
+  var ring=document.getElementById("medalRing"), arc=document.getElementById("medalArc"),
+      num=document.getElementById("medalN");
+  if(!ring) return function(){};
+  var NS="http://www.w3.org/2000/svg", tiles=[];
+  // мозаика: три кольца тессер разного размера
+  [[118,34,7.5],[136,40,8.5],[155,46,9.5]].forEach(function(cfg,ri){
+    var r=cfg[0], n=cfg[1], sz=cfg[2];
+    for(var i=0;i<n;i++){
+      var a=i/n*Math.PI*2, cxp=150+Math.cos(a)*r, cyp=150+Math.sin(a)*r;
+      var t=document.createElementNS(NS,"rect");
+      t.setAttribute("x",(cxp-sz/2).toFixed(2)); t.setAttribute("y",(cyp-sz/2).toFixed(2));
+      t.setAttribute("width",sz); t.setAttribute("height",sz); t.setAttribute("rx",1.2);
+      t.setAttribute("transform","rotate("+(a*180/Math.PI+45).toFixed(1)+" "+cxp.toFixed(2)+" "+cyp.toFixed(2)+")");
+      t.setAttribute("class","medal-tile");
+      t.setAttribute("fill", ri===2 ? "#6B4718" : ri===1 ? "#573914" : "#4A3110");
+      t.setAttribute("opacity", (0.16+ri*0.05).toFixed(2));
+      ring.appendChild(t); tiles.push(t);
+    }
+  });
+  // перемешиваем детерминированно, чтобы камни зажигались вразброс
+  var order=tiles.map(function(_,i){ return i; });
+  for(var i=order.length-1;i>0;i--){ var j=(i*7919)%(i+1); var tmp=order[i]; order[i]=order[j]; order[j]=tmp; }
+  return function(score,total){
+    num.textContent=score;
+    arc.style.strokeDashoffset = 591*(1-score/total);
+    var lit=Math.round(order.length*score/total);
+    order.forEach(function(idx,k){
+      var t=tiles[idx];
+      if(k<lit){ t.setAttribute("fill","#F0B255"); t.setAttribute("opacity",(0.55+((k*37)%40)/100).toFixed(2)); }
+    });
+  };
+})();
+
+/* ═══════════ ИГРА В ПАРЫ ═══════════ */
+(function(){
+  var box=document.getElementById("pairs"), nEl=document.getElementById("pairN"),
+      mEl=document.getElementById("pairMiss"), done=document.getElementById("pairDone"),
+      btn=document.getElementById("pairNew");
+  var POOL=[]; Object.keys(GROUPS).forEach(function(g){ GROUPS[g].forEach(function(w){ POOL.push(w); }); });
+  var seed=7, found=0, miss=0, sel=null, lock=false;
+  function rnd(){ seed=(seed*1103515245+12345)&0x7fffffff; return seed/0x7fffffff; }
+  function shuffle(a){ for(var i=a.length-1;i>0;i--){ var j=Math.floor(rnd()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+  function round(){
+    found=0; miss=0; sel=null; lock=false;
+    nEl.textContent=0; mEl.textContent=0; done.hidden=true; box.innerHTML="";
+    var pick=shuffle(POOL.slice()).slice(0,6);
+    var cells=[];
+    pick.forEach(function(w,i){
+      cells.push({k:i,side:"de",txt:w[0]});
+      cells.push({k:i,side:"ru",txt:w[1]});
+    });
+    shuffle(cells).forEach(function(c){
+      var b=document.createElement("button");
+      b.type="button"; b.className="pc"+(c.side==="de"?" de-side":"");
+      b.textContent=c.txt; b.dataset.k=c.k; b.dataset.side=c.side;
+      b.addEventListener("click",function(){ tap(b); });
+      box.appendChild(b);
+    });
+  }
+  function tap(b){
+    if(lock||b.disabled) return;
+    if(b.dataset.side==="de"&&SPEAK) SPEAK(b.textContent);
+    if(!sel){ sel=b; b.classList.add("sel"); return; }
+    if(sel===b){ b.classList.remove("sel"); sel=null; return; }
+    if(sel.dataset.side===b.dataset.side){ sel.classList.remove("sel"); sel=b; b.classList.add("sel"); return; }
+    if(sel.dataset.k===b.dataset.k){
+      var a=sel; sel=null;
+      a.classList.remove("sel"); a.classList.add("hit"); b.classList.add("hit");
+      setTimeout(function(){ a.disabled=true; b.disabled=true; },420);
+      found++; nEl.textContent=found;
+      if(found===6){
+        done.hidden=false;
+        done.textContent = miss===0 ? "Шесть из шести без единого промаха. Берите новый раунд."
+                         : miss<=2 ? "Собрано. Промахов почти нет — можно усложнять."
+                         : "Собрано. Промахи были: пролистайте карточки и заходите ещё раз.";
+      }
+    } else {
+      lock=true; var a=sel; sel=null;
+      a.classList.remove("sel"); a.classList.add("miss"); b.classList.add("miss");
+      miss++; mEl.textContent=miss;
+      setTimeout(function(){ a.classList.remove("miss"); b.classList.remove("miss"); lock=false; },400);
+    }
+  }
+  btn.addEventListener("click",round);
+  round();
+})();
 
 /* ═══ лайтбокс ═══ */
 var lb=document.getElementById("lb"), lbimg=document.getElementById("lbimg");

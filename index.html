@@ -174,50 +174,26 @@
       <p class="hint-line">Наведите на реликвию или коснитесь её, чтобы раскрыть</p>
     </div>
 
-    <div class="relics">
-      <button class="relic" type="button">
-        <span class="rface">
-          <span class="rword de">gut</span>
-          <span class="rtr">хорошо</span>
-        </span>
-        <span class="rback">
-          <span class="rrow"><i>Positiv</i><b class="de">gut</b><s>хорошо</s></span>
-          <span class="rrow"><i>Komparativ</i><b class="de">besser</b><s>лучше</s></span>
-          <span class="rrow"><i>Superlativ</i><b class="de">am besten</b><s>лучше всего</s></span>
-        </span>
+    <div class="cxrow" id="cxrow">
+      <button class="cx on" type="button" data-cx="0" aria-expanded="true">
+        <span class="cx-n">(1)</span>
+        <span class="cx-tile"><span class="cx-w de">gut</span><span class="cx-t">хорошо</span></span>
+        <span class="cx-panel"><span class="cx-in"><span class="cx-row"><i>Positiv</i><b class="de">gut</b><s>хорошо</s></span><span class="cx-row"><i>Komparativ</i><b class="de">besser</b><s>лучше</s></span><span class="cx-row"><i>Superlativ</i><b class="de">am besten</b><s>лучше всего</s></span></span></span>
       </button>
-      <button class="relic" type="button">
-        <span class="rface">
-          <span class="rword de">gern</span>
-          <span class="rtr">охотно</span>
-        </span>
-        <span class="rback">
-          <span class="rrow"><i>Positiv</i><b class="de">gern</b><s>охотно</s></span>
-          <span class="rrow"><i>Komparativ</i><b class="de">lieber</b><s>охотнее</s></span>
-          <span class="rrow"><i>Superlativ</i><b class="de">am liebsten</b><s>охотнее всего</s></span>
-        </span>
+      <button class="cx" type="button" data-cx="1" aria-expanded="false">
+        <span class="cx-n">(2)</span>
+        <span class="cx-tile"><span class="cx-w de">gern</span><span class="cx-t">охотно</span></span>
+        <span class="cx-panel"><span class="cx-in"><span class="cx-row"><i>Positiv</i><b class="de">gern</b><s>охотно</s></span><span class="cx-row"><i>Komparativ</i><b class="de">lieber</b><s>охотнее</s></span><span class="cx-row"><i>Superlativ</i><b class="de">am liebsten</b><s>охотнее всего</s></span></span></span>
       </button>
-      <button class="relic" type="button">
-        <span class="rface">
-          <span class="rword de">bald</span>
-          <span class="rtr">скоро</span>
-        </span>
-        <span class="rback">
-          <span class="rrow"><i>Positiv</i><b class="de">bald</b><s>скоро</s></span>
-          <span class="rrow"><i>Komparativ</i><b class="de">eher</b><s>скорее</s></span>
-          <span class="rrow"><i>Superlativ</i><b class="de">am ehesten</b><s>скорее всего</s></span>
-        </span>
+      <button class="cx" type="button" data-cx="2" aria-expanded="false">
+        <span class="cx-n">(3)</span>
+        <span class="cx-tile"><span class="cx-w de">bald</span><span class="cx-t">скоро</span></span>
+        <span class="cx-panel"><span class="cx-in"><span class="cx-row"><i>Positiv</i><b class="de">bald</b><s>скоро</s></span><span class="cx-row"><i>Komparativ</i><b class="de">eher</b><s>скорее</s></span><span class="cx-row"><i>Superlativ</i><b class="de">am ehesten</b><s>скорее всего</s></span></span></span>
       </button>
-      <button class="relic" type="button">
-        <span class="rface">
-          <span class="rword de">viel</span>
-          <span class="rtr">много</span>
-        </span>
-        <span class="rback">
-          <span class="rrow"><i>Positiv</i><b class="de">viel</b><s>много</s></span>
-          <span class="rrow"><i>Komparativ</i><b class="de">mehr</b><s>больше</s></span>
-          <span class="rrow"><i>Superlativ</i><b class="de">am meisten</b><s>больше всего</s></span>
-        </span>
+      <button class="cx" type="button" data-cx="3" aria-expanded="false">
+        <span class="cx-n">(4)</span>
+        <span class="cx-tile"><span class="cx-w de">viel</span><span class="cx-t">много</span></span>
+        <span class="cx-panel"><span class="cx-in"><span class="cx-row"><i>Positiv</i><b class="de">viel</b><s>много</s></span><span class="cx-row"><i>Komparativ</i><b class="de">mehr</b><s>больше</s></span><span class="cx-row"><i>Superlativ</i><b class="de">am meisten</b><s>больше всего</s></span></span></span>
       </button>
     </div>
 
@@ -347,7 +323,7 @@
 
     <div class="seek">
       <svg class="seek-i" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M13 13 L18 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-      <input id="seek" type="search" placeholder="Найти слово или перевод — sehr, очень, совсем…" aria-label="Поиск по карточкам" autocomplete="off">
+      <input id="seek" type="search" placeholder="Найти: sehr, очень, разговорное, книжное…" aria-label="Поиск по карточкам" autocomplete="off">
       <button class="seek-x" type="button" id="seekX" aria-label="Очистить">×</button>
     </div>
     <p class="seek-none" id="seekNone" hidden>Ничего не нашлось. Попробуйте часть слова.</p>
@@ -363,6 +339,59 @@
 
     <p class="grouph"><span class="gn">IV</span>Живая разговорная речь<em>13 слов</em></p>
     <div class="cards" id="g4"></div>
+
+
+    <p class="grouph"><span class="gn">✦</span>Куда его ставить<em>5 правил</em></p>
+
+    <div class="rules">
+      <div class="rule">
+        <span class="rnum">1</span>
+        <p class="rt">Усилитель идёт <b>прямо перед</b> словом, которое усиливает</p>
+        <p class="ok"><span class="mk">✓</span><span class="de">Ich bin <b>sehr</b> müde.</span></p>
+        <p class="no"><span class="mk">✗</span><span class="de">Ich bin müde sehr.</span></p>
+        <p class="rw">Между усилителем и его словом ничего не вставляют.</p>
+      </div>
+
+      <div class="rule">
+        <span class="rnum">2</span>
+        <p class="rt">С существительным <span class="de">sehr</span> не работает — нужен <span class="de">viel</span> или <span class="de">etwas</span></p>
+        <p class="no"><span class="mk">✗</span><span class="de">Ich habe <b>sehr</b> Geld.</span></p>
+        <p class="ok"><span class="mk">✓</span><span class="de">Ich habe <b>viel</b> Geld.</span> <s class="ru">— много денег</s></p>
+        <p class="ok"><span class="mk">✓</span><span class="de">Ich habe <b>etwas</b> Geld.</span> <s class="ru">— немного денег</s></p>
+        <p class="rw">sehr усиливает прилагательные, наречия и глаголы. Количество вещей — это viel / wenig / etwas.</p>
+      </div>
+
+      <div class="rule">
+        <span class="rnum">3</span>
+        <p class="rt">С глаголом усилитель уходит <b>в конец</b>, а не перед глагол</p>
+        <p class="ok"><span class="mk">✓</span><span class="de">Ich freue mich <b>sehr</b>.</span> <s class="ru">— Я очень рад.</s></p>
+        <p class="no"><span class="mk">✗</span><span class="de">Ich sehr freue mich.</span></p>
+        <p class="rw">Второе место в предложении занято глаголом — туда усилитель не пускают.</p>
+      </div>
+
+      <div class="rule">
+        <span class="rnum">4</span>
+        <p class="rt">Отрицание: <span class="de">nicht</span> к признаку, <span class="de">kein</span> к предмету</p>
+        <p class="ok"><span class="mk">✓</span><span class="de">Das ist <b>gar nicht</b> lustig.</span> <s class="ru">— совсем не смешно</s></p>
+        <p class="ok"><span class="mk">✓</span><span class="de">Sie spricht <b>überhaupt kein</b> Deutsch.</span> <s class="ru">— вообще не говорит</s></p>
+        <p class="rw">Deutsch — существительное, поэтому kein. Lustig — прилагательное, поэтому nicht.</p>
+      </div>
+
+      <div class="rule">
+        <span class="rnum">5</span>
+        <p class="rt"><span class="de">nicht besonders</span> и <span class="de">besonders nicht</span> — не одно и то же</p>
+        <p class="ok"><span class="mk">✓</span><span class="de"><b>nicht besonders</b> gut</span> <s class="ru">— не особенно хорошо</s></p>
+        <p class="no"><span class="mk">✗</span><span class="de">besonders nicht gut</span></p>
+        <p class="rw">Порядок этих двух слов менять нельзя: второй вариант по-немецки не говорят.</p>
+      </div>
+    </div>
+
+    <p class="grouph"><span class="gn">✦</span>Регистр<em>где какое уместно</em></p>
+    <div class="regs">
+      <div class="reg r-sp"><b>Разговорное</b><p class="de">echt · total · unheimlich · wahnsinnig · halbwegs</p><p class="rw">С друзьями и в чате. В заявлении в Amt такое лучше не писать.</p></div>
+      <div class="reg r-nt"><b>Нейтральное</b><p class="de">sehr · ziemlich · besonders · völlig · relativ · wirklich</p><p class="rw">Годится везде: и в разговоре, и в письме. С них и начинайте.</p></div>
+      <div class="reg r-bk"><b>Книжное</b><p class="de">äußerst · höchst · überaus · ungemein · vergleichsweise · durchaus</p><p class="rw">Статьи, доклады, официальные письма. В болтовне звучит напыщенно.</p></div>
+    </div>
 
     <div class="warn">
       <p><b class="g">Две тонкости, на которых спотыкаются.</b></p>
@@ -464,16 +493,59 @@
     </div>
   </div>
 
-  <p class="galh">Настоящие экраны платформы — листайте вбок</p>
-  <div class="gal" id="gal">
-    <figure class="gi"><img src="assets/platform/sm/p1-home.jpg" data-full="assets/platform/p1-home.jpg" width="760" height="496" alt="Главная страница платформы Stellas в Notion" loading="lazy" decoding="async"><figcaption><b>Главная</b>Навигация, план, заметки и подборки по уровням</figcaption></figure>
-    <figure class="gi"><img src="assets/platform/sm/p2-guides.jpg" data-full="assets/platform/p2-guides.jpg" width="760" height="496" alt="Содержание раздела грамматики" loading="lazy" decoding="async"><figcaption><b>Грамматика</b>От алфавита и правил чтения до глаголов и падежей</figcaption></figure>
-    <figure class="gi"><img src="assets/platform/sm/p4-words.jpg" data-full="assets/platform/p4-words.jpg" width="760" height="358" alt="Тренажёр слов с озвучкой" loading="lazy" decoding="async"><figcaption><b>Слова с озвучкой</b>Карточка, перевод, кнопка HÖREN — слово узнаётся на слух</figcaption></figure>
-    <figure class="gi"><img src="assets/platform/sm/p5-builder.jpg" data-full="assets/platform/p5-builder.jpg" width="760" height="358" alt="Sentence Builder" loading="lazy" decoding="async"><figcaption><b>Sentence Builder</b>Собрать фразу и сразу проверить порядок слов</figcaption></figure>
-    <figure class="gi"><img src="assets/platform/sm/p6-tracker.jpg" data-full="assets/platform/p6-tracker.jpg" width="760" height="496" alt="Трекер привычек и статистика" loading="lazy" decoding="async"><figcaption><b>Трекер и статистика</b>Чтение, слушание, речь и письмо — прогресс видно цифрами</figcaption></figure>
-    <figure class="gi"><img src="assets/platform/sm/p7-work.jpg" data-full="assets/platform/p7-work.jpg" width="760" height="496" alt="Лексика: работа, документы, госорганы" loading="lazy" decoding="async"><figcaption><b>Работа и госорганы</b>JobCenter, поиск работы, собеседование, транспорт</figcaption></figure>
-    <figure class="gi"><img src="assets/platform/sm/p8-situations.jpg" data-full="assets/platform/p8-situations.jpg" width="760" height="515" alt="Лексика: больница, аптека, магазин" loading="lazy" decoding="async"><figcaption><b>Больница и магазин</b>У терапевта, в аптеке, звонок в скорую, возврат товара</figcaption></figure>
+  <p class="galh">Настоящие экраны платформы — наведите или коснитесь</p>
+  <div class="axrow" id="axrow">
+    <button class="ax on" type="button" data-ax="0" aria-expanded="true">
+      <img src="assets/platform/sm/p1-home.jpg" data-full="assets/platform/p1-home.jpg" width="760" height="496" alt="Главная страница платформы Stellas в Notion" loading="lazy" decoding="async">
+      <span class="ax-veil" aria-hidden="true"></span>
+      <span class="ax-num">01</span>
+      <span class="ax-tab" aria-hidden="true">Главная</span>
+      <span class="ax-body"><b>Главная</b><span>Навигация, план, заметки и подборки по уровням</span></span>
+    </button>
+    <button class="ax" type="button" data-ax="1" aria-expanded="false">
+      <img src="assets/platform/sm/p2-guides.jpg" data-full="assets/platform/p2-guides.jpg" width="760" height="496" alt="Содержание раздела грамматики" loading="lazy" decoding="async">
+      <span class="ax-veil" aria-hidden="true"></span>
+      <span class="ax-num">02</span>
+      <span class="ax-tab" aria-hidden="true">Грамматика</span>
+      <span class="ax-body"><b>Грамматика</b><span>От алфавита и правил чтения до глаголов и падежей</span></span>
+    </button>
+    <button class="ax" type="button" data-ax="2" aria-expanded="false">
+      <img src="assets/platform/sm/p4-words.jpg" data-full="assets/platform/p4-words.jpg" width="760" height="358" alt="Тренажёр слов с озвучкой" loading="lazy" decoding="async">
+      <span class="ax-veil" aria-hidden="true"></span>
+      <span class="ax-num">03</span>
+      <span class="ax-tab" aria-hidden="true">Слова с озвучкой</span>
+      <span class="ax-body"><b>Слова с озвучкой</b><span>Карточка, перевод, кнопка HÖREN — слово узнаётся на слух</span></span>
+    </button>
+    <button class="ax" type="button" data-ax="3" aria-expanded="false">
+      <img src="assets/platform/sm/p5-builder.jpg" data-full="assets/platform/p5-builder.jpg" width="760" height="358" alt="Sentence Builder" loading="lazy" decoding="async">
+      <span class="ax-veil" aria-hidden="true"></span>
+      <span class="ax-num">04</span>
+      <span class="ax-tab" aria-hidden="true">Sentence Builder</span>
+      <span class="ax-body"><b>Sentence Builder</b><span>Собрать фразу и сразу проверить порядок слов</span></span>
+    </button>
+    <button class="ax" type="button" data-ax="4" aria-expanded="false">
+      <img src="assets/platform/sm/p6-tracker.jpg" data-full="assets/platform/p6-tracker.jpg" width="760" height="496" alt="Трекер привычек" loading="lazy" decoding="async">
+      <span class="ax-veil" aria-hidden="true"></span>
+      <span class="ax-num">05</span>
+      <span class="ax-tab" aria-hidden="true">Трекер и статистика</span>
+      <span class="ax-body"><b>Трекер и статистика</b><span>Чтение, слушание, речь и письмо — прогресс видно цифрами</span></span>
+    </button>
+    <button class="ax" type="button" data-ax="5" aria-expanded="false">
+      <img src="assets/platform/sm/p7-work.jpg" data-full="assets/platform/p7-work.jpg" width="760" height="496" alt="Лексика: работа и госорганы" loading="lazy" decoding="async">
+      <span class="ax-veil" aria-hidden="true"></span>
+      <span class="ax-num">06</span>
+      <span class="ax-tab" aria-hidden="true">Работа и госорганы</span>
+      <span class="ax-body"><b>Работа и госорганы</b><span>JobCenter, поиск работы, собеседование, транспорт</span></span>
+    </button>
+    <button class="ax" type="button" data-ax="6" aria-expanded="false">
+      <img src="assets/platform/sm/p8-situations.jpg" data-full="assets/platform/p8-situations.jpg" width="760" height="515" alt="Лексика: больница и магазин" loading="lazy" decoding="async">
+      <span class="ax-veil" aria-hidden="true"></span>
+      <span class="ax-num">07</span>
+      <span class="ax-tab" aria-hidden="true">Больница и магазин</span>
+      <span class="ax-body"><b>Больница и магазин</b><span>У терапевта, в аптеке, звонок в скорую, возврат товара</span></span>
+    </button>
   </div>
+  <p class="axhint">Нажмите на раскрытый экран, чтобы увеличить</p>
 
   <div class="wrap">
     <div class="plans">
@@ -556,8 +628,9 @@
   --ember-hot:#FFB65C;
   --steel:#8FC6E6;
   --steel-deep:#17415C;
-  --parchment:#EFE3CE;
-  --dust:#9C8B75;
+  --parchment:#EFE7DA;
+  --ink-hi:#FFFAF0;
+  --dust:#AB9C88;
   --bad:#E0604F;
   --ok:#7FD6A8;
 
@@ -578,7 +651,7 @@ img{max-width:100%;height:auto;display:block}
   padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
 
 /* ── угли на фоне ── */
-#embers{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;opacity:.85}
+#embers{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;opacity:.42}
 
 /* ── HUD ── */
 .hud{position:fixed;top:0;left:0;right:0;z-index:40;
@@ -625,11 +698,14 @@ img{max-width:100%;height:auto;display:block}
 .clabel{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--ember);margin:0 0 6px;font-weight:700}
 .lead{font-size:18px;color:var(--dust);margin:0 0 26px;text-wrap:balance}
 .center{text-align:center}
-.fine{font-size:13px;color:#7A6B5A;line-height:1.55}
+.fine{font-size:13px;color:#96856F;line-height:1.55}
 .de{font-family:var(--serif);color:var(--gold-hi)}
 .ru{color:var(--dust)}
 .g{color:var(--gold)}
-b,strong{font-weight:700;color:var(--gold-hi)}
+.warn p,.note p{font-size:16.5px;line-height:1.62}
+/* Жирное выделяется яркостью, а не цветом: золото зарезервировано
+   за немецкими словами и заголовками, иначе текст читается как сплошной орнамент. */
+b,strong{font-weight:700;color:var(--ink-hi)}
 s.ru{text-decoration:none}
 .hint-line{font-size:13px;letter-spacing:.06em;color:var(--steel);text-transform:none}
 
@@ -730,7 +806,8 @@ s.ru{text-decoration:none}
   border:1px solid var(--line);border-left:2px solid var(--gold-deep);
   border-radius:4px;padding:20px 20px;margin-bottom:26px;display:flex;flex-direction:column;gap:11px}
 .ch.alt .scroll-panel{background:linear-gradient(180deg,var(--stone),rgba(29,21,16,.35))}
-.scroll-panel p{margin:0}
+.scroll-panel p{margin:0;font-size:17.5px;line-height:1.72;max-width:62ch;color:var(--parchment)}
+.scroll-panel .hint-line{font-size:14px;line-height:1.5}
 
 /* ── дуэль прил/нареч ── */
 .duel{display:grid;grid-template-columns:1fr;gap:14px;align-items:center}
@@ -739,7 +816,7 @@ s.ru{text-decoration:none}
 .slab{display:inline-block;font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--ember);margin-bottom:9px;font-weight:700}
 .side .de{font-size:21px;margin:0 0 4px;line-height:1.3}
 .side .ru{margin:0 0 10px;font-size:15px}
-.side .note{margin:0;font-size:13px;color:#7A6B5A;padding-top:9px;border-top:1px solid var(--line)}
+.side .note{margin:0;font-size:13px;color:#96856F;padding-top:9px;border-top:1px solid var(--line)}
 .vs{text-align:center;color:var(--gold-deep);font-size:18px}
 
 /* ── ступени ── */
@@ -755,7 +832,7 @@ s.ru{text-decoration:none}
 .sw{display:block;font-size:30px;line-height:1.15;color:var(--gold-hi)}
 .sw b{color:var(--ember-hot);font-weight:400}
 .sr{display:block;color:var(--dust);font-size:15px;margin-top:2px}
-.sh{display:block;font-size:13px;color:#7A6B5A;margin-top:9px;padding-top:9px;border-top:1px solid var(--line)}
+.sh{display:block;font-size:13px;color:#96856F;margin-top:9px;padding-top:9px;border-top:1px solid var(--line)}
 
 /* ── кузница ── */
 .forge{background:linear-gradient(180deg,rgba(240,138,40,.06),transparent 60%),var(--crypt-2);
@@ -843,7 +920,7 @@ s.ru{text-decoration:none}
 .cf{background:linear-gradient(180deg,var(--crypt-2),rgba(8,6,4,.75));align-items:center;text-align:center}
 .cf .cw{font-family:var(--serif);font-size:clamp(19px,5.4vw,25px);color:var(--gold-hi);line-height:1.1}
 .cf .ct{font-size:12.5px;color:var(--dust)}
-.cf .cflip{position:absolute;bottom:9px;font-size:8.5px;letter-spacing:.18em;text-transform:uppercase;color:#5E5142}
+.cf .cflip{position:absolute;bottom:9px;font-size:8.5px;letter-spacing:.18em;text-transform:uppercase;color:#7C6C58}
 .cb{transform:rotateY(180deg);background:linear-gradient(180deg,rgba(240,138,40,.13),var(--crypt-2));
   border-color:var(--gold-deep);text-align:left}
 .cb .cde{font-family:var(--serif);font-size:14.5px;color:var(--gold-hi);line-height:1.34}
@@ -918,7 +995,7 @@ s.ru{text-decoration:none}
 .plan li{position:relative;padding-left:18px;font-size:14.5px;color:var(--dust);line-height:1.45}
 .plan li::before{content:"✦";position:absolute;left:0;top:0;color:var(--gold-deep);font-size:11px}
 .price{margin:0 0 16px;display:flex;align-items:baseline;gap:10px}
-.pold{color:#6B5C4C;font-size:18px}
+.pold{color:#8B7A66;font-size:18px}
 .pnew{font-family:var(--serif);font-size:40px;color:var(--gold-hi);line-height:1}
 
 /* ── финал ── */
@@ -951,7 +1028,7 @@ s.ru{text-decoration:none}
 
 
 /* ═══════════ АТМОСФЕРА: лучи, колоннада ═══════════ */
-.rays{position:absolute;inset:-20% -30%;z-index:1;pointer-events:none;opacity:.5;
+.rays{position:absolute;inset:-20% -30%;z-index:1;pointer-events:none;opacity:.34;
   background:repeating-conic-gradient(from 0deg at 50% 8%,
     rgba(240,138,40,.085) 0deg 5deg, transparent 5deg 17deg);
   mask-image:radial-gradient(ellipse at 50% 6%,#000 8%,transparent 62%);
@@ -987,7 +1064,7 @@ s.ru{text-decoration:none}
 .scale-word{margin:6px 0 0;display:flex;flex-direction:column;gap:2px;align-items:center}
 .scale-word span{font-family:var(--serif);font-size:26px;color:var(--ember-hot)}
 .scale-word em{font-style:normal;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--dust)}
-.slider{appearance:none;-webkit-appearance:none;width:100%;height:34px;background:transparent;cursor:pointer;margin:0}
+.slider{appearance:none;-webkit-appearance:none;width:100%;height:46px;background:transparent;cursor:pointer;margin:0;touch-action:pan-y}
 .slider::-webkit-slider-runnable-track{height:4px;border-radius:99px;
   background:linear-gradient(90deg,#2A3A46,#7A5A28 40%,#F0902A 74%,#FFE7B4)}
 .slider::-moz-range-track{height:4px;border-radius:99px;
@@ -1000,12 +1077,12 @@ s.ru{text-decoration:none}
 .slider:focus-visible::-webkit-slider-thumb{outline:2px solid var(--gold);outline-offset:2px}
 .scale-notches{display:flex;justify-content:space-between;gap:2px;margin-top:-6px}
 .nt{flex:1;appearance:none;background:transparent;border:0;cursor:pointer;padding:6px 0 0;
-  font-family:var(--serif);font-size:10.5px;color:#6B5C4C;line-height:1.2;
+  font-family:var(--serif);font-size:10.5px;color:#8B7A66;line-height:1.2;
   transition:color .25s;min-height:44px;-webkit-tap-highlight-color:transparent;
   overflow:hidden;text-overflow:ellipsis}
 .nt:hover{color:var(--gold)}
 .nt.on{color:var(--ember-hot)}
-.scale-hint{margin:0;text-align:center;font-size:13px;color:#7A6B5A;min-height:2.6em;transition:opacity .3s}
+.scale-hint{margin:0;text-align:center;font-size:13px;color:#96856F;min-height:2.6em;transition:opacity .3s}
 .hear{display:inline-flex;align-items:center;gap:9px;margin:4px auto 0;cursor:pointer;
   appearance:none;font-family:var(--sans);background:rgba(143,198,230,.1);
   border:1px solid rgba(143,198,230,.34);color:var(--steel);border-radius:99px;
@@ -1029,7 +1106,7 @@ s.ru{text-decoration:none}
 .seek-i{width:19px;height:19px;flex:none;color:var(--dust)}
 .seek input{flex:1;min-width:0;appearance:none;background:transparent;border:0;outline:none;
   color:var(--parchment);font-family:var(--sans);font-size:15px;padding:14px 0;min-height:48px}
-.seek input::placeholder{color:#6B5C4C}
+.seek input::placeholder{color:#8B7A66}
 .seek input::-webkit-search-cancel-button{display:none}
 .seek-x{appearance:none;background:transparent;border:0;cursor:pointer;color:var(--dust);
   font-size:22px;line-height:1;padding:0 4px;min-height:44px;min-width:32px;opacity:0;pointer-events:none;transition:.2s}
@@ -1099,6 +1176,146 @@ s.ru{text-decoration:none}
   .pc.de-side{font-size:15px}
   .scale-word span{font-size:22px}
 }
+
+
+/* ═══════════ АККОРДЕОН-ГАЛЕРЕЯ (expanded card) ═══════════
+   На телефоне раскрывается вниз, на широком экране — вбок. */
+.axrow{display:flex;flex-direction:column;gap:8px;position:relative;z-index:3;
+  max-width:1080px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left))}
+.ax{position:relative;appearance:none;border:1px solid var(--line);background:var(--crypt-2);
+  border-radius:8px;overflow:hidden;cursor:pointer;padding:0;text-align:left;
+  height:74px;flex:0 0 auto;
+  transition:height .62s cubic-bezier(.22,.85,.25,1),border-color .4s,box-shadow .5s;
+  -webkit-tap-highlight-color:transparent}
+.ax.on{height:min(62vw,300px);border-color:var(--gold-deep);box-shadow:0 24px 60px -30px rgba(240,138,40,.6)}
+.ax img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;
+  transform:scale(1.06);filter:brightness(.4) saturate(.7);
+  transition:filter .6s,transform .8s cubic-bezier(.22,.85,.25,1)}
+.ax.on img{filter:brightness(.92) saturate(1);transform:scale(1);cursor:zoom-in}
+.ax-veil{position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(8,6,4,.62) 0%,rgba(8,6,4,.1) 34%,rgba(8,6,4,.9) 100%);
+  opacity:.55;transition:opacity .55s}
+.ax.on .ax-veil{opacity:1}
+.ax-num{position:absolute;top:11px;left:13px;z-index:2;font-family:var(--serif);
+  font-size:13px;letter-spacing:.1em;color:var(--gold-hi);opacity:.85;
+  text-shadow:0 1px 8px rgba(0,0,0,.9)}
+.ax-tab{position:absolute;top:12px;left:46px;right:14px;z-index:2;
+  font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--dust);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:opacity .35s;
+  text-shadow:0 1px 8px rgba(0,0,0,.9)}
+.ax.on .ax-tab{opacity:0}
+.ax-body{position:absolute;left:14px;right:14px;bottom:14px;z-index:2;display:grid;gap:3px;
+  opacity:0;transform:translateY(14px);transition:opacity .45s .16s,transform .5s .16s}
+.ax.on .ax-body{opacity:1;transform:none}
+.ax-body b{font-family:var(--serif);font-size:clamp(18px,4.6vw,24px);color:var(--gold-hi);
+  font-weight:400;letter-spacing:.04em;text-shadow:0 2px 12px rgba(0,0,0,.9)}
+.ax-body span{font-size:13.5px;color:#D9CBB6;line-height:1.4;text-shadow:0 1px 10px rgba(0,0,0,.95)}
+.axhint{text-align:center;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;
+  color:#8B7A66;margin:14px 0 0;position:relative;z-index:3}
+
+/* ═══════════ АККОРДЕОН-ИСКЛЮЧЕНИЯ (card interactions) ═══════════ */
+.cxrow{display:flex;flex-direction:column;gap:9px;margin-bottom:24px}
+.cx{position:relative;appearance:none;cursor:pointer;padding:0;text-align:left;
+  border:1px solid var(--line);border-radius:6px;background:var(--crypt-2);
+  display:flex;align-items:stretch;overflow:hidden;
+  transition:border-color .4s,box-shadow .5s,background .4s;
+  -webkit-tap-highlight-color:transparent}
+.ch.alt .cx{background:var(--stone)}
+.cx.on{border-color:var(--gold-deep);box-shadow:0 20px 46px -26px rgba(240,138,40,.55)}
+.cx-n{position:absolute;top:9px;right:12px;z-index:2;font-family:var(--serif);
+  font-size:12px;color:#8B7A66;transition:color .4s}
+.cx.on .cx-n{color:var(--gold)}
+.cx-tile{flex:0 0 116px;display:grid;place-items:center;align-content:center;gap:2px;
+  padding:20px 10px;background:linear-gradient(160deg,rgba(240,138,40,.1),transparent 70%);
+  border-right:1px solid var(--line);transition:background .5s}
+.cx.on .cx-tile{background:linear-gradient(160deg,rgba(240,138,40,.22),transparent 74%)}
+.cx-w{font-family:var(--serif);font-size:28px;color:var(--gold-hi);line-height:1}
+.cx-t{font-size:12px;color:var(--dust)}
+.cx-panel{flex:1 1 auto;display:grid;grid-template-rows:0fr;
+  transition:grid-template-rows .55s cubic-bezier(.22,.85,.25,1)}
+.cx.on .cx-panel{grid-template-rows:1fr}
+.cx-in{overflow:hidden;display:grid;align-content:center;gap:7px;padding:0 16px}
+.cx.on .cx-in{padding:16px}
+.cx-row{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;
+  opacity:0;transform:translateX(-10px);transition:opacity .4s,transform .45s}
+.cx.on .cx-row{opacity:1;transform:none}
+.cx.on .cx-row:nth-child(2){transition-delay:.09s}
+.cx.on .cx-row:nth-child(3){transition-delay:.18s}
+.cx-row i{font-style:normal;font-size:8.5px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--dust);font-weight:700;flex:0 0 100%}
+.cx-row b{font-family:var(--serif);font-size:19px;color:var(--gold-hi);font-weight:400}
+.cx-row s{text-decoration:none;font-size:13px;color:var(--dust)}
+
+@media (min-width:760px){
+  .axrow{flex-direction:row;height:440px;gap:10px;padding:0 40px}
+  .ax{height:100%;flex:0 1 88px;transition:flex-grow .62s cubic-bezier(.22,.85,.25,1),
+      flex-basis .62s cubic-bezier(.22,.85,.25,1),border-color .4s,box-shadow .5s}
+  .ax.on{flex:6 1 88px;height:100%}
+  .ax-tab{top:auto;bottom:16px;left:14px;right:14px;
+    writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap;
+    height:calc(100% - 74px);text-overflow:clip}
+  .ax-body{left:22px;right:22px;bottom:20px}
+  .cxrow{flex-direction:row;gap:12px;height:190px}
+  .cx{flex:0 1 128px;flex-direction:column;transition:flex-grow .55s cubic-bezier(.22,.85,.25,1),
+      flex-basis .55s cubic-bezier(.22,.85,.25,1),border-color .4s,box-shadow .5s}
+  .cx.on{flex:3 1 128px}
+  .cx-tile{flex:0 0 auto;border-right:0;border-bottom:1px solid var(--line);padding:18px 10px}
+  .cx-panel{grid-template-rows:1fr;grid-template-columns:0fr;
+    transition:grid-template-columns .55s cubic-bezier(.22,.85,.25,1)}
+  .cx.on .cx-panel{grid-template-columns:1fr}
+  .cx-in{align-content:start;padding:0}
+  .cx.on .cx-in{padding:14px}
+}
+@media (max-width:380px){
+  .cx-tile{flex-basis:96px;padding:16px 8px}
+  .cx-w{font-size:24px}
+  .ax{height:66px}
+}
+
+
+/* ═══════════ ПРАВИЛА ПОРЯДКА СЛОВ ═══════════ */
+.rules{display:grid;grid-template-columns:1fr;gap:11px}
+.rule{position:relative;border:1px solid var(--line);border-radius:6px;padding:18px 18px 16px 52px;
+  background:var(--crypt-2)}
+.ch.alt .rule{background:var(--stone)}
+.rnum{position:absolute;left:16px;top:17px;width:24px;height:24px;display:grid;place-items:center;
+  border-radius:50%;border:1px solid var(--gold-deep);font-family:var(--serif);
+  font-size:13px;color:var(--gold-hi)}
+.rt{margin:0 0 12px;font-size:16.5px;line-height:1.45;color:var(--parchment)}
+.rule .ok,.rule .no{margin:0 0 7px;display:flex;gap:9px;align-items:baseline;flex-wrap:wrap;
+  font-size:16px;line-height:1.45}
+.rule .mk{flex:none;width:17px;font-weight:800;font-size:14px}
+.rule .ok .mk{color:var(--ok)}
+.rule .no .mk{color:var(--bad)}
+.rule .no .de{color:#B9A48A;text-decoration:line-through;text-decoration-color:rgba(224,96,79,.55)}
+.rule .ru{text-decoration:none;color:var(--dust);font-size:14px}
+.rw{margin:10px 0 0;padding-top:10px;border-top:1px solid var(--line);
+  font-size:14.5px;line-height:1.55;color:var(--dust)}
+
+/* ═══════════ РЕГИСТР ═══════════ */
+.regs{display:grid;grid-template-columns:1fr;gap:10px}
+.reg{border:1px solid var(--line);border-left:3px solid var(--gold-deep);border-radius:6px;
+  padding:16px 18px;background:var(--crypt-2)}
+.ch.alt .reg{background:var(--stone)}
+.r-sp{border-left-color:#5FA8C9}
+.r-nt{border-left-color:var(--gold)}
+.r-bk{border-left-color:#9E7BC4}
+.reg b{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:8px;color:var(--parchment)}
+.reg .de{margin:0 0 8px;font-size:17px;line-height:1.5}
+.reg .rw{margin:0;padding:0;border:0}
+@media (min-width:760px){
+  .rules{grid-template-columns:1fr 1fr}
+  .rules .rule:last-child{grid-column:span 2}
+  .regs{grid-template-columns:repeat(3,1fr)}
+}
+
+
+.creg{position:absolute;top:8px;left:9px;font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;
+  font-weight:800;padding:3px 7px;border-radius:99px;line-height:1;border:1px solid currentColor;opacity:.8}
+.creg.r-n{color:var(--gold)}
+.creg.r-r{color:#5FA8C9}
+.creg.r-k{color:#A98BCE}
+.cf{position:relative}
 
 /* ── появление ── */
 .js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
@@ -1347,45 +1564,45 @@ document.querySelectorAll(".relic").forEach(function(r){
 /* ═══ 33 карточки ═══ */
 var GROUPS={
  g1:[
-  ["etwas","немного","Ich habe etwas Geld.","У меня есть немного денег."],
-  ["sehr","очень","Es ist sehr kalt draußen.","На улице очень холодно."],
-  ["ganz","совсем","Wir haben ganz vergessen, ihn einzuladen.","Мы совсем забыли пригласить его."],
-  ["anders","иначе","Wir müssen das anders machen.","Мы должны сделать это иначе."],
-  ["kaum","едва","Ich kann kaum noch etwas sehen.","Я едва могу что-то разглядеть."]
+  ["etwas","немного","Ich habe etwas Geld.","У меня есть немного денег.","n"],
+  ["sehr","очень","Es ist sehr kalt draußen.","На улице очень холодно.","n"],
+  ["ganz","совсем","Wir haben ganz vergessen, ihn einzuladen.","Мы совсем забыли пригласить его.","n"],
+  ["anders","иначе","Wir müssen das anders machen.","Мы должны сделать это иначе.","n"],
+  ["kaum","едва","Ich kann kaum noch etwas sehen.","Я едва могу что-то разглядеть.","n"]
  ],
  g2:[
-  ["immer","всегда","Ich trinke immer morgens Kaffee.","Я всегда пью кофе по утрам."],
-  ["oft","часто","Wir gehen oft ins Kino.","Мы часто ходим в кино."],
-  ["manchmal","иногда","Er kommt manchmal zu spät.","Иногда он опаздывает."],
-  ["überhaupt nicht","вообще не","Sie spricht überhaupt kein Deutsch.","Она вообще не говорит по-немецки."],
-  ["gar nicht","совсем не","Das ist gar nicht lustig.","Это совсем не смешно."]
+  ["immer","всегда","Ich trinke immer morgens Kaffee.","Я всегда пью кофе по утрам.","n"],
+  ["oft","часто","Wir gehen oft ins Kino.","Мы часто ходим в кино.","n"],
+  ["manchmal","иногда","Er kommt manchmal zu spät.","Иногда он опаздывает.","n"],
+  ["überhaupt nicht","вообще не","Sie spricht überhaupt kein Deutsch.","Она вообще не говорит по-немецки.","n"],
+  ["gar nicht","совсем не","Das ist gar nicht lustig.","Это совсем не смешно.","n"]
  ],
  g3:[
-  ["nicht besonders","не особенно","Das Buch war nicht besonders interessant.","Книга была не особенно интересной."],
-  ["halbwegs","до некоторой степени","Ich bin halbwegs zufrieden.","Я до некоторой степени доволен."],
-  ["einigermaßen","более или менее","Das Essen ist einigermaßen lecker.","Еда более или менее вкусная."],
-  ["relativ","относительно","Er ist relativ neu hier.","Он здесь относительно недавно."],
-  ["vergleichsweise","сравнительно","Das Auto ist vergleichsweise günstig.","Машина сравнительно недорогая."],
-  ["recht","довольно","Das Buch ist recht interessant.","Книга довольно интересная."],
-  ["besonders","особенно","Sie mag besonders gern Schokolade.","Она особенно любит шоколад."],
-  ["ziemlich","довольно","Es ist schon ziemlich spät.","Уже довольно поздно."],
-  ["völlig","полностью","Ich bin völlig einverstanden.","Я полностью согласен."],
-  ["ungemein","необычайно","Sie ist ungemein freundlich.","Она необычайно дружелюбна."]
+  ["nicht besonders","не особенно","Das Buch war nicht besonders interessant.","Книга была не особенно интересной.","n"],
+  ["halbwegs","до некоторой степени","Ich bin halbwegs zufrieden.","Я до некоторой степени доволен.","r"],
+  ["einigermaßen","более или менее","Das Essen ist einigermaßen lecker.","Еда более или менее вкусная.","n"],
+  ["relativ","относительно","Er ist relativ neu hier.","Он здесь относительно недавно.","n"],
+  ["vergleichsweise","сравнительно","Das Auto ist vergleichsweise günstig.","Машина сравнительно недорогая.","k"],
+  ["recht","довольно","Das Buch ist recht interessant.","Книга довольно интересная.","k"],
+  ["besonders","особенно","Sie mag besonders gern Schokolade.","Она особенно любит шоколад.","n"],
+  ["ziemlich","довольно","Es ist schon ziemlich spät.","Уже довольно поздно.","n"],
+  ["völlig","полностью","Ich bin völlig einverstanden.","Я полностью согласен.","n"],
+  ["ungemein","необычайно","Sie ist ungemein freundlich.","Она необычайно дружелюбна.","k"]
  ],
  g4:[
-  ["wirklich","действительно","Das ist wirklich lecker.","Это действительно вкусно."],
-  ["echt","реально","Der Film war echt gut.","Фильм был реально хороший."],
-  ["total","совершенно","Ich bin total müde.","Я совершенно вымотан."],
-  ["absolut","абсолютно","Du hast absolut recht.","Ты абсолютно прав."],
-  ["äußerst","крайне","Die Lage ist äußerst schwierig.","Ситуация крайне сложная."],
-  ["höchst","в высшей степени","Das ist höchst interessant.","Это в высшей степени интересно."],
-  ["überaus","чрезвычайно","Sie war überaus freundlich.","Она была чрезвычайно приветлива."],
-  ["unheimlich","жутко (= очень)","Es hat unheimlich viel Spaß gemacht.","Было жутко весело."],
-  ["wahnsinnig","безумно","Ich freue mich wahnsinnig.","Я безумно рад."],
-  ["extrem","крайне","Es war extrem heiß.","Было крайне жарко."],
-  ["durchaus","вполне","Das ist durchaus möglich.","Это вполне возможно."],
-  ["zu","слишком","Der Kaffee ist zu heiß.","Кофе слишком горячий."],
-  ["ein bisschen","немного","Ich bin ein bisschen nervös.","Я немного волнуюсь."]
+  ["wirklich","действительно","Das ist wirklich lecker.","Это действительно вкусно.","n"],
+  ["echt","реально","Der Film war echt gut.","Фильм был реально хороший.","r"],
+  ["total","совершенно","Ich bin total müde.","Я совершенно вымотан.","r"],
+  ["absolut","абсолютно","Du hast absolut recht.","Ты абсолютно прав.","n"],
+  ["äußerst","крайне","Die Lage ist äußerst schwierig.","Ситуация крайне сложная.","k"],
+  ["höchst","в высшей степени","Das ist höchst interessant.","Это в высшей степени интересно.","k"],
+  ["überaus","чрезвычайно","Sie war überaus freundlich.","Она была чрезвычайно приветлива.","k"],
+  ["unheimlich","жутко (= очень)","Es hat unheimlich viel Spaß gemacht.","Было жутко весело.","r"],
+  ["wahnsinnig","безумно","Ich freue mich wahnsinnig.","Я безумно рад.","r"],
+  ["extrem","крайне","Es war extrem heiß.","Было крайне жарко.","n"],
+  ["durchaus","вполне","Das ist durchaus möglich.","Это вполне возможно.","k"],
+  ["zu","слишком","Der Kaffee ist zu heiß.","Кофе слишком горячий.","n"],
+  ["ein bisschen","немного","Ich bin ein bisschen nervös.","Я немного волнуюсь.","n"]
  ]
 };
 var flipped=0, colN=document.getElementById("colN"), colBar=document.getElementById("colBar"),
@@ -1400,9 +1617,11 @@ Object.keys(GROUPS).forEach(function(gid){
   GROUPS[gid].forEach(function(w){
     var b=document.createElement("button");
     b.type="button"; b.className="card";
-    b.dataset.find=(w[0]+" "+w[1]+" "+w[2]+" "+w[3]).toLowerCase();
+    var regName={n:"нейтральное",r:"разговорное",k:"книжное"}[w[4]]||"";
+    b.dataset.find=(w[0]+" "+w[1]+" "+w[2]+" "+w[3]+" "+regName).toLowerCase();
     b.innerHTML='<span class="ci">'+
-      '<span class="cf"><span class="cw">'+w[0]+'</span><span class="ct">'+w[1]+'</span><span class="cflip">открыть</span></span>'+
+      '<span class="cf"><span class="creg r-'+w[4]+'">'+({n:"нейтр",r:"разг",k:"книжн"}[w[4]]||"")+'</span>'+
+       '<span class="cw">'+w[0]+'</span><span class="ct">'+w[1]+'</span><span class="cflip">открыть</span></span>'+
       '<span class="cb"><span class="cde">'+w[2]+'</span><span class="cru">'+w[3]+'</span>'+
         '<span class="chear" role="button" tabindex="0" aria-label="Прослушать по-немецки">'+
         '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 8v4h3l4 3V5L7 8H4z" fill="currentColor"/>'+
@@ -1724,13 +1943,47 @@ var MEDAL=(function(){
   round();
 })();
 
+/* ═══════════ АККОРДЕОНЫ ═══════════
+   Один активный элемент. На мышке — раскрытие по наведению,
+   на тач-устройствах — по тапу (иначе первый тап уходит в «ховер»). */
+function accordion(rowId, itemSel, opts){
+  var row=document.getElementById(rowId);
+  if(!row) return;
+  var items=[].slice.call(row.querySelectorAll(itemSel));
+  function open(i){
+    items.forEach(function(el,j){
+      var on=j===i;
+      el.classList.toggle("on",on);
+      el.setAttribute("aria-expanded",on?"true":"false");
+    });
+  }
+  items.forEach(function(el,i){
+    if(!TOUCH) el.addEventListener("mouseenter",function(){ open(i); });
+    el.addEventListener("click",function(ev){
+      if(el.classList.contains("on") && opts && opts.onActiveClick){
+        if(opts.onActiveClick(el,ev)) return;
+      }
+      open(i);
+    });
+    el.addEventListener("focus",function(){ open(i); });
+  });
+}
+accordion("axrow",".ax",{ onActiveClick:function(el,ev){
+  // повторный клик по раскрытому экрану открывает его во весь экран
+  var im=el.querySelector("img");
+  if(im && (ev.target===im || el.classList.contains("on"))){ openLb(im); return true; }
+  return false;
+}});
+accordion("cxrow",".cx");
+
 /* ═══ лайтбокс ═══ */
 var lb=document.getElementById("lb"), lbimg=document.getElementById("lbimg");
-document.querySelectorAll(".gi img, .rev img").forEach(function(im){
-  im.addEventListener("click",function(){
-    lbimg.src=im.dataset.full||im.currentSrc||im.src; lbimg.alt=im.alt;
-    lb.hidden=false; document.body.style.overflow="hidden";
-  });
+function openLb(im){
+  lbimg.src=im.dataset.full||im.currentSrc||im.src; lbimg.alt=im.alt;
+  lb.hidden=false; document.body.style.overflow="hidden";
+}
+document.querySelectorAll(".rev img").forEach(function(im){
+  im.addEventListener("click",function(){ openLb(im); });
 });
 function closeLb(){ lb.hidden=true; lbimg.removeAttribute("src"); document.body.style.overflow=""; }
 document.getElementById("lbx").addEventListener("click",closeLb);
